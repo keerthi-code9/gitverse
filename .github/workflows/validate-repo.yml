@@ -1,0 +1,26 @@
+name: Validate GitVerse Repository
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-docs-and-scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run repository structure, link, and Mermaid checks
+        run: python .github/scripts/validate_repo.py
+
+      - name: Check Bash script syntax
+        run: |
+          find . -type f -name "*.sh" -print0 | xargs -0 -n1 bash -n

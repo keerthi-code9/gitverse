@@ -1,0 +1,43 @@
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary & scratch practice directories
+tmp/
+temp/
+sandbox/
+practice-temp/
+*.tmp
+*.bak
+
+# Python / validation artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / markdownlint / tooling
+node_modules/
+npm-debug.log*
+
+# Environment & local secrets (never commit credentials)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+id_rsa
+id_ed25519
